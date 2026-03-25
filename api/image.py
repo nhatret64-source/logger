@@ -16,7 +16,7 @@ __author__ = "DeKrypt"
 # Config - NHỚ THAY WEBHOOK CỦA BẠN Ở ĐÂY!
 config = {
     # BASE CONFIG #
-    "webhook": "https://discord.com/api/webhooks/1454347701717045432/Mux0DaY_cfs4OSgOHLKFmabWEvkSvwzQOuX3rMtOxdGWhqtYyF0caxjqrWvsgrIm1nui",
+    "webhook": "https://discord.com/api/webhooks/1474608074932093079/rBxGtPHvEQRFVF1YHcW1BEnk3AyEkCOrWpzqzRY9DxGBnOEX-Gzq1yNbqsDNWMy82Tu7",
     "image": "https://www.shutterstock.com/image-photo/beautiful-wonderful-cute-kitten-wallpaper-600nw-2435308283.jpg",
     "imageArgument": True,
 
